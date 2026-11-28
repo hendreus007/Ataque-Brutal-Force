@@ -255,36 +255,6 @@ Este projeto permitiu simular, de ponta a ponta, três cenários distintos de at
 
 ---
 
-## 🧾 Estrutura do Repositório
-
-```
-.
-├── README.md
-├── wordlists/
-│   ├── users.txt
-│   ├── pass.txt
-│   ├── smb_users.txt
-│   └── senhas_spray.txt
-└── images/
-    ├── rede_only_kali.png
-    ├── rede_only_metaspoitable.png
-    ├── ping_verificar_comunicacao.png
-    ├── nmap_kali.png
-    ├── criando_a_lista_do_brutal.png
-    ├── medusa_brutal.png
-    ├── login_ftp.png
-    ├── iniciar_dvwa.png
-    ├── dvwa_formulario.png
-    ├── cookies.png
-    ├── accont_found.png
-    ├── medusa_script.png
-    ├── enum4linux.png
-    ├── usuarios_encontrados.png
-    ├── wordlist.png
-    ├── conta_encontrada_medusa.png
-    └── smb_entrado.png
-```
-
 ---
 
 ## 📚 Referências
