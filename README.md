@@ -255,8 +255,6 @@ Este projeto permitiu simular, de ponta a ponta, três cenários distintos de at
 
 ---
 
----
-
 ## 📚 Referências
 
 - [Kali Linux – Site Oficial](https://www.kali.org/)
